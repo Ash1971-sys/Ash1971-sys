@@ -1,6 +1,6 @@
 # Ashmit Rana
 
-I build tools for learning to code and exploring data. Two questions behind my projects are *How would I explain this program in Hinglish?* and *How does a district’s climate affect building design?*
+I’m Ashmit Rana, and I build AI agents and machine learning applications in Python. In [Devpost_AgentOS](https://github.com/Ash1971-sys/Devpost_AgentOS), I explore how an agent can turn a task description into a sequence of tool calls. My [Amazon-ML-challenge](https://github.com/Ash1971-sys/Amazon-ML-challenge) project uses clues like pack size and weight to predict prices from product listings. I’m currently exploring how chunk size affects which passages a retrieval-augmented generation (RAG) system finds in a PDF.
 
 ## Selected projects
 
