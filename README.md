@@ -1,18 +1,28 @@
 # Ashmit Rana
 
-I’m Ashmit Rana, and I build AI agents and machine learning applications in Python. In [Devpost_AgentOS](https://github.com/Ash1971-sys/Devpost_AgentOS), I explore how an agent can turn a task description into a sequence of tool calls. My [Amazon-ML-challenge](https://github.com/Ash1971-sys/Amazon-ML-challenge) project uses clues like pack size and weight to predict prices from product listings. I’m currently exploring how chunk size affects which passages a retrieval-augmented generation (RAG) system finds in a PDF.
+**AI/ML Engineer & AI/LLM Application Developer**
 
-## Selected projects
+I build retrieval-augmented generation (RAG) pipelines, autonomous agents and machine learning applications. My projects turn plain-language requests into tool calls and product descriptions into price estimates. I’m exploring how the way we split PDFs into passages affects the answers people can find. I’m open to AI/ML and data roles.
 
-| Project | What you can do | Explore the code |
-| --- | --- | --- |
-| [Code-Sarthi](https://github.com/Ash1971-sys/Code-Sarthi) | Get a code explanation in Hinglish and practice viva questions. | [Architecture](https://github.com/Ash1971-sys/Code-Sarthi/blob/main/ARCHITECTURE.md) |
-| [Indian Climate Analysis](https://github.com/Ash1971-sys/Climate) | Explore climate data for 700+ districts and compare passive building design options. | [React frontend](https://github.com/Ash1971-sys/Climate/tree/main/frontend) |
-| [Premier League Analytics](https://github.com/Ash1971-sys/PL-) | Explore five seasons of match data and build a tactical XI. | [Forecasts](https://github.com/Ash1971-sys/PL-/blob/main/season_forecast.py) · [Tests](https://github.com/Ash1971-sys/PL-/tree/main/tests) |
+## Featured projects
 
-## Experiments and notebooks
+| Project | What it does |
+| --- | --- |
+| [Devpost_AgentOS](https://github.com/Ash1971-sys/Devpost_AgentOS) | Breaks a request into dependent tasks and connects agents to tools through MCP. |
+| [Amazon-ML-challenge](https://github.com/Ash1971-sys/Amazon-ML-challenge) | Estimates product prices from catalog details such as brand, pack size and weight. |
+| [AI-Trip-Planner](https://github.com/Ash1971-sys/AI-Trip-Planner) | Helps travelers choose destinations by festival date, country and budget. |
+| [Rag](https://github.com/Ash1971-sys/Rag) | Finds passages related to a question by comparing embeddings of PDF text. |
 
-- [Product pricing](https://github.com/Ash1971-sys/Amazon-ML-challenge) — Extract pack size, weight and brand from catalog text to predict product prices.
-- [Document retrieval](https://github.com/Ash1971-sys/Rag) — Load PDFs, split text into chunks and search for similar passages using embeddings.
+## Core tech stack
 
-**Tools I use** · Python, JavaScript, React, Node.js, Streamlit, scikit-learn and AWS Bedrock
+- **Data and ML** · Python, Jupyter Notebooks, scikit-learn, XGBoost
+- **Retrieval and agents** · LangChain, Sentence Transformers, Chroma, Google ADK, MCP
+- **Applications and infrastructure** · TypeScript, FastAPI, Terraform (HCL)
+
+## Contact
+
+[GitHub](https://github.com/Ash1971-sys) · [Project portfolio](https://github.com/Ash1971-sys?tab=repositories)
+
+<!-- Replace the contact line above when public details are ready.
+[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE/) · [Email](mailto:YOUR-EMAIL@example.com) · [Portfolio](https://YOUR-PORTFOLIO.example.com)
+-->
