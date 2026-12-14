@@ -1,28 +1,15 @@
 # Ashmit Rana
 
-**AI/ML Engineer & AI/LLM Application Developer**
+AI/ML engineer building Python tools for document retrieval, autonomous agents and data analysis.
 
-I build retrieval-augmented generation (RAG) pipelines, autonomous agents and machine learning applications. My projects turn plain-language requests into tool calls and product descriptions into price estimates. I’m exploring how the way we split PDFs into passages affects the answers people can find. I’m open to AI/ML and data roles.
+## Selected projects
 
-## Featured projects
-
-| Project | What it does |
+| Project | What you can explore |
 | --- | --- |
-| [Devpost_AgentOS](https://github.com/Ash1971-sys/Devpost_AgentOS) | Breaks a request into dependent tasks and connects agents to tools through MCP. |
-| [Amazon-ML-challenge](https://github.com/Ash1971-sys/Amazon-ML-challenge) | Estimates product prices from catalog details such as brand, pack size and weight. |
-| [AI-Trip-Planner](https://github.com/Ash1971-sys/AI-Trip-Planner) | Helps travelers choose destinations by festival date, country and budget. |
-| [Rag](https://github.com/Ash1971-sys/Rag) | Finds passages related to a question by comparing embeddings of PDF text. |
+| [AgentOS](https://github.com/Ash1971-sys/Devpost_AgentOS) | See how an agent turns a request into a task plan and calls tools with human approval. [Architecture](https://github.com/Ash1971-sys/Devpost_AgentOS/blob/main/docs/architecture.md) |
+| [PDF retrieval](https://github.com/Ash1971-sys/Rag) | Follow a PDF from text extraction to semantic search in a [Jupyter notebook](https://github.com/Ash1971-sys/Rag/blob/main/pdf_loader.ipynb). |
+| [ClimatePulse India](https://github.com/Ash1971-sys/Climate) | Compare climate conditions across 700+ districts and explore passive building strategies. [Live demo](https://indian-climate-analysis.vercel.app) |
 
-## Core tech stack
+**Stack** · Python, Jupyter, LangChain, Chroma, Google ADK, FastAPI, TypeScript and Terraform (HCL)
 
-- **Data and ML** · Python, Jupyter Notebooks, scikit-learn, XGBoost
-- **Retrieval and agents** · LangChain, Sentence Transformers, Chroma, Google ADK, MCP
-- **Applications and infrastructure** · TypeScript, FastAPI, Terraform (HCL)
-
-## Contact
-
-[GitHub](https://github.com/Ash1971-sys) · [Project portfolio](https://github.com/Ash1971-sys?tab=repositories)
-
-<!-- Replace the contact line above when public details are ready.
-[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE/) · [Email](mailto:YOUR-EMAIL@example.com) · [Portfolio](https://YOUR-PORTFOLIO.example.com)
--->
+**Open to AI/ML and data roles** · [ashmitrana676@gmail.com](mailto:ashmitrana676@gmail.com) · [More projects](https://github.com/Ash1971-sys?tab=repositories)
