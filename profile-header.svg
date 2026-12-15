@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Ashmit Rana · AI/ML Engineer</title>
+<desc id="desc">An orbiting network of points around a teal wireframe globe. Retrieval, agents and analytics.</desc>
+<defs>
+ <linearGradient id="sky"><stop stop-color="#08172d"/><stop offset="1" stop-color="#0b2443"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#197f8a" stop-opacity=".62"/><stop offset="1" stop-color="#123563" stop-opacity="0"/></radialGradient>
+ <radialGradient id="world" cx="28%" cy="22%" r="86%"><stop stop-color="#19798a"/><stop offset=".58" stop-color="#124369"/><stop offset="1" stop-color="#081c38"/></radialGradient>
+ <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#6cbdd1" opacity=".18"/></pattern>
+ <path id="track" d="M -222 0 A 222 57 0 1 0 222 0 A 222 57 0 1 0 -222 0"/>
+ <g id="star" fill="#fff4cb"><path d="M0 -8 Q1 -1 8 0 Q1 1 0 8 Q-1 1 -8 0 Q-1 -1 0 -8"/></g>
+ <style>
+ .orbit { animation: orbit 15s linear infinite; offset-path:path('M -222 0 A 222 57 0 1 0 222 0 A 222 57 0 1 0 -222 0'); }
+ .spark { animation: shine 3s ease-in-out infinite alternate; }
+ @keyframes orbit { to { offset-distance:100% } }
+ @keyframes shine { from {opacity:.35} to {opacity:1} }
+ @media (prefers-reduced-motion: reduce) { .orbit,.spark {animation:none} }
+ </style>
+</defs>
+<rect width="1200" height="300" rx="24" fill="url(#sky)"/>
+<rect width="1200" height="300" rx="24" fill="url(#dots)"/>
+<circle cx="934" cy="150" r="330" fill="url(#light)"/>
+<g font-family="'Segoe UI',Arial,sans-serif">
+ <text x="64" y="70" fill="#63ebd4" font-size="21" font-weight="700" letter-spacing="4">AI / ML ENGINEER</text>
+ <text x="59" y="164" font-size="69" font-weight="700" letter-spacing="-2" fill="#f9fcff">Hi, I’m Ashmit Rana<tspan fill="#65ead2">.</tspan></text>
+ <path d="M65 219h33" stroke="#ffba76" stroke-width="5" stroke-linecap="round"/>
+ <text x="116" y="228" font-size="26" fill="#d2e7f5">RAG pipelines  ·  AI agents  ·  Data analytics</text>
+</g>
+<g transform="translate(936 150)">
+ <g transform="rotate(-21)"><use xlink:href="#track" fill="none" stroke="#7fddff" stroke-width="1.5" opacity=".6"/><circle class="orbit" r="5" fill="#ffba76"/></g>
+ <g transform="rotate(19)"><use xlink:href="#track" fill="none" stroke="#6dead9" stroke-dasharray="4 7"/><circle class="orbit" style="animation-delay:-8s" r="5" fill="#89ffed"/></g>
+ <g transform="rotate(19)" stroke="#76efdc" fill="none">
+ <circle r="114" fill="url(#world)" stroke-width="2"/>
+ <g opacity=".57" stroke-width="1.1">
+ <ellipse rx="15" ry="114"/>
+ <ellipse rx="42" ry="114"/>
+ <ellipse rx="67" ry="114"/>
+ <ellipse rx="87" ry="114"/>
+ <ellipse rx="102" ry="114"/>
+ <ellipse rx="111" ry="114"/>
+ <ellipse cy="-95" rx="63.02" ry="3.75"/>
+ <ellipse cy="-76" rx="84.97" ry="7.08"/>
+ <ellipse cy="-57" rx="98.73" ry="9.67"/>
+ <ellipse cy="-38" rx="107.48" ry="11.52"/>
+ <ellipse cy="-19" rx="112.41" ry="12.63"/>
+ <ellipse cy="0" rx="114.00" ry="13.00"/>
+ <ellipse cy="19" rx="112.41" ry="12.63"/>
+ <ellipse cy="38" rx="107.48" ry="11.52"/>
+ <ellipse cy="57" rx="98.73" ry="9.67"/>
+ <ellipse cy="76" rx="84.97" ry="7.08"/>
+ <ellipse cy="95" rx="63.02" ry="3.75"/>
+ </g></g>
+ <path transform="rotate(-21)" d="M-222 0 A222 57 0 0 0 222 0" fill="none" stroke="#d9fffa" stroke-width="2"/>
+ <g fill="#fff2bd"><circle cx="-74" cy="-48" r="4"/>
+<circle cx="9" cy="63" r="4"/>
+<circle cx="36" cy="-69" r="4"/>
+<circle cx="79" cy="33" r="4"/>
+<circle cx="-53" cy="14" r="4"/></g>
+</g>
+<g class="spark"><use xlink:href="#star" x="715" y="73"/><use xlink:href="#star" x="1101" y="248"/><use xlink:href="#star" x="783" y="264"/><use xlink:href="#star" x="1060" y="42"/></g>
+</svg>
