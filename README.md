@@ -6,12 +6,13 @@ I build applied AI systems — LLM agents that turn natural language into execut
 
 ## 🚀 Featured projects
 
-- **[Devpost_AgentOS](https://github.com/Ash1971-sys/Devpost_AgentOS)** — Turns natural-language requests into task plans using MCP tools, Google ADK and human approval steps. [Devpost submission](https://devpost.com/software/agentos-e0wuf1)
-- **[Amazon-ML-challenge](https://github.com/Ash1971-sys/Amazon-ML-challenge)** — Estimates product prices from catalog text, pack size, weight and brand using feature engineering and XGBoost regression. [Training pipeline](https://github.com/Ash1971-sys/Amazon-ML-challenge/blob/main/Amazon-Ml-Challange-2025-main/complete_ml_pipeline.py)
-- **[PL-](https://github.com/Ash1971-sys/PL-)** — Visualizes Premier League data so fans can compare seasons and test formations in a tactical simulator. [Live demo](https://premier-league-analytics-ecru.vercel.app)
-- **[AI-Trip-Planner](https://github.com/Ash1971-sys/AI-Trip-Planner)** — A command-line tool that finds festivals by month or country and builds itineraries with estimated costs. [Sample output](https://github.com/Ash1971-sys/AI-Trip-Planner#preview)
-
-**Also live on Vercel** · [ClimatePulse India](https://indian-climate-analysis.vercel.app) — Compare climate conditions and passive building strategies across 700+ districts.
+| Project | What it does | Explore |
+| :--- | :--- | :---: |
+| **[AgentOS](https://github.com/Ash1971-sys/Devpost_AgentOS)** | Turns requests into task plans with Google ADK, MCP tools and human approvals. | [Devpost ↗](https://devpost.com/software/agentos-e0wuf1) |
+| **[Amazon ML Challenge](https://github.com/Ash1971-sys/Amazon-ML-challenge)** | Predicts prices from product descriptions, pack size, weight and brand using XGBoost. | [Pipeline ↗](https://github.com/Ash1971-sys/Amazon-ML-challenge/blob/main/Amazon-Ml-Challange-2025-main/complete_ml_pipeline.py) |
+| **[Premier League Analytics](https://github.com/Ash1971-sys/PL-)** | Compares five seasons of match data and lets fans test formations in Tactical 11. | [Live demo ↗](https://premier-league-analytics-ecru.vercel.app) |
+| **[AI Trip Planner](https://github.com/Ash1971-sys/AI-Trip-Planner)** | Finds festivals by month or country and builds itineraries with estimated costs. | [Sample ↗](https://github.com/Ash1971-sys/AI-Trip-Planner#preview) |
+| **[ClimatePulse India](https://github.com/Ash1971-sys/Climate)** | Maps climate conditions and passive building strategies across 700+ districts. | [Live demo ↗](https://indian-climate-analysis.vercel.app) |
 
 ## 🛠️ Tech stack
 
