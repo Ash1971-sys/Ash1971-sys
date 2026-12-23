@@ -13,8 +13,9 @@ dialog::backdrop{background:#1d21172b}
 h2{display:flex;align-items:center;gap:.5em;font:600 clamp(32px,5vw,68px)/1 var(--pixel);text-transform:uppercase;margin:0 0 .7em;letter-spacing:-.04em}
 h2 svg{width:.86em;fill:var(--accent)}
 .sheet p,dl{font-size:clamp(18px,1.6vw,26px);line-height:1.5;letter-spacing:-.025em}
-.bio p:first-child,.contact p{font-size:clamp(30px,3.8vw,56px);font-weight:600;line-height:1.12;letter-spacing:-.05em;margin-bottom:.55em}
-.bio p+p{max-width:65ch}
+.bio p:first-child,.contact p:first-child{font-size:clamp(30px,3.8vw,56px);font-weight:600;line-height:1.12;letter-spacing:-.05em;margin-bottom:.55em}
+.bio p+p,.contact p+p{max-width:65ch}
+.bio p+p+p{margin-top:1em}
 .links,.links a,.links button,.controls{display:flex;align-items:center;gap:.5em}
 .links{gap:1em 2em;flex-wrap:wrap;margin-top:1.6em;font-weight:650;font-size:clamp(16px,1.3vw,22px)}
 .links a,.links button{border-bottom:1px solid;padding:5px 0}
