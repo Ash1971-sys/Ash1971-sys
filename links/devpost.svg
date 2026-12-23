@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="46" viewBox="0 0 160 46">
+ <rect x="1" y="1" width="158" height="44" rx="10" fill="#5a48bb"/>
+ <path transform="translate(11 10)" d="M10 3h12l6 10-6 10H10L4 13zM14 8v10c9 0 9-10 0-10z" stroke="white" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="50" y="30" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="bold" fill="white">Devpost</text>
+ <path transform="translate(134 17)" d="M0 12L12 0H2M12 0v10" stroke="white" stroke-width="2" fill="none"/>
+</svg>

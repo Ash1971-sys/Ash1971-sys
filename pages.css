@@ -1,0 +1,75 @@
+body:has(dialog[open]){overflow:hidden}
+dialog{position:fixed;inset:0;border:none;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;color:var(--ink);background:var(--paper);overscroll-behavior:contain}
+dialog::backdrop{background:#1d21172b}
+.page{min-height:100%}
+.page-header,.page-footer{font:700 14px var(--mono)}
+.page-no{font-weight:700}
+.page-footer button{padding:8px 0;gap:.75em}
+.page-footer button:hover,.links :is(a,button):hover{color:#1f58e1}
+.prev svg,.left svg{rotate:180deg}
+.content{display:grid;align-items:center;padding:5vh 0}
+.sheet{width:min(100%,940px);margin:auto;animation:appear .45s ease-out both}
+@keyframes appear{from{transform:translateY(14px);opacity:0}}
+h2{display:flex;align-items:center;gap:.5em;font:600 clamp(32px,5vw,68px)/1 var(--pixel);text-transform:uppercase;margin:0 0 .7em;letter-spacing:-.04em}
+h2 svg{width:.86em;fill:var(--accent)}
+.sheet p,dl{font-size:clamp(18px,1.6vw,26px);line-height:1.5;letter-spacing:-.025em}
+.bio p:first-child,.contact p{font-size:clamp(30px,3.8vw,56px);font-weight:600;line-height:1.12;letter-spacing:-.05em;margin-bottom:.55em}
+.bio p+p{max-width:65ch}
+.links,.links a,.links button,.controls{display:flex;align-items:center;gap:.5em}
+.links{gap:1em 2em;flex-wrap:wrap;margin-top:1.6em;font-weight:650;font-size:clamp(16px,1.3vw,22px)}
+.links a,.links button{border-bottom:1px solid;padding:5px 0}
+.links svg{width:1.1em}
+.contact .pill{margin-top:2rem}
+dl{margin:0}
+dl div{display:grid;grid-template-columns:35% 1fr;gap:1em;align-items:baseline;padding:1em 0;border-top:1px solid #ccc}
+dt{font-weight:700}
+dd{margin:0}
+.projects{display:grid;grid-template-columns:39% 1fr;align-items:center;gap:6%}
+.print{display:grid;place-items:center;background-image:linear-gradient(90deg,#fff2 1px,transparent 1px),linear-gradient(#fff2 1px,transparent 1px);background-size:15px 15px;aspect-ratio:1;border-radius:12px}
+.print svg{width:63%}
+h3{font-size:clamp(29px,3vw,48px);margin:.25em 0;line-height:1.05;letter-spacing:-.04em}
+.description p{font-size:clamp(16px,1.35vw,20px)}
+.controls{margin-top:1.5em}
+.controls button{width:44px;height:44px;border:1px solid;border-radius:50%;display:grid;place-items:center}
+.controls button:hover{color:white;background:var(--ink)}
+.section-3{text-align:center}
+.section-3 h2,.card-area .links{justify-content:center}
+.section-3 h2{font-size:clamp(30px,3.6vw,54px);margin-bottom:1em}
+.perspective{width:min(100%,61svh,550px);margin:auto;perspective:1200px;container-type:inline-size}
+.business{position:relative;width:100%;aspect-ratio:1.78;display:block;transform-style:preserve-3d;transition:transform .65s cubic-bezier(.2,.75,.32,1.08),rotate .22s ease-out;border-radius:3cqw;box-shadow:0 3cqw 7cqw #28231733}
+.flipped{transform:rotateY(180deg)}
+.business-face{border-radius:inherit;position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;backface-visibility:hidden;background:#142c59;color:white;padding:6cqw 7cqw;font:400 3.2cqw var(--mono);overflow:hidden}
+.card-top{display:flex;justify-content:space-between;width:100%;align-items:center;font-weight:700}
+.card-top img{width:10cqw}
+.business strong{display:block;font:600 9cqw/1.2 var(--pixel);margin-top:auto;letter-spacing:-.06em}
+.business small{margin-top:auto;font-size:3cqw}
+.reverse{transform:rotateY(180deg);background:#97e6fa;color:var(--ink);flex-direction:row;align-items:center;justify-content:space-between;text-align:left}
+.reverse strong{font-size:7cqw;letter-spacing:-.05em;margin-bottom:1.5cqw}
+.reverse canvas{width:41%;height:auto;image-rendering:pixelated}
+@media(max-width:760px){
+ .page-footer{font-size:12px}
+ .content{padding:36px 0}
+ .projects{grid-template-columns:1fr;gap:22px}
+ .print{aspect-ratio:2.2}
+ .print svg{width:36%;max-width:155px}
+ .links{gap:.65em 1.4em}
+ dl div{display:block}
+ .page-footer button{gap:.3em}
+ .contact .links{align-items:flex-start;flex-direction:column}
+}
+
+
+.picker{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:2em}
+.picker button{background:#e4efff;border-radius:7px;padding:.65em .85em;font-size:14px;font-weight:600}
+.picker button:hover{background:#cfdefc}
+.picker button[aria-pressed=true]{background:#245ae6;color:white}
+.section-1 h2{margin-bottom:.45em}
+.section-1 .projects{grid-template-columns:33% 1fr}
+@media(max-width:760px){
+ .section-1 .projects{grid-template-columns:1fr}
+ .picker{gap:6px;margin-bottom:1.2em}
+ .picker button{font-size:13px}
+ .print{aspect-ratio:3.5}
+ .print svg{width:24%}
+ .controls{margin-top:1em}
+}

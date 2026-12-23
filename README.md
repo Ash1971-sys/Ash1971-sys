@@ -1,44 +1,46 @@
-<img src="./profile-header.svg" width="100%" alt="Hi, I’m Ashmit Rana. AI/ML engineer working on RAG pipelines, AI agents and data analytics.">
+<a href="https://ashmit-rana-portfolio.vercel.app/"><img src="./profile-header.svg" width="100%" alt="Ashmit Rana — AI/ML engineer in India, open to AI/ML and data roles. Visit my portfolio."></a>
 
-**Open to AI/ML and data roles** &nbsp;·&nbsp; India (UTC+05:30) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ashmit-rana-43351628b/) &nbsp;·&nbsp; [Email](mailto:ashmitrana676@gmail.com) &nbsp;·&nbsp; [Devpost](https://devpost.com/ashmit-23bcon2167/achievements)
+<p align="center">
+  <a href="https://ashmit-rana-portfolio.vercel.app/"><img src="./links/portfolio.svg" height="38" alt="Portfolio"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ashmit-rana-43351628b/"><img src="./links/linkedin.svg" height="38" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="mailto:ashmitrana676@gmail.com"><img src="./links/email.svg" height="38" alt="Email"></a>
+  &nbsp;
+  <a href="https://devpost.com/ashmit-23bcon2167/achievements"><img src="./links/devpost.svg" height="38" alt="Devpost"></a>
+</p>
 
-I build applied AI systems — LLM agents that turn natural language into executable task plans, RAG pipelines for [document search](https://github.com/Ash1971-sys/Rag), and machine learning models for structured prediction problems. My work spans agent orchestration with MCP tools, feature engineering and regression, and front-end prototypes for data-driven tools.
+I’m **Ashmit Rana**, an AI/ML engineer in India. I build tools that help people answer questions with data. You can try a price estimate, compare checkout experiments or explore climate data in the demos below.
 
-## 🚀 Featured projects
+**Open to AI/ML and data roles** · [ashmitrana676@gmail.com](mailto:ashmitrana676@gmail.com) · [Save my contact](https://ashmit-rana-portfolio.vercel.app/#business-card)
 
-| Project | What it does | Explore |
-| :--- | :--- | :---: |
-| **[AgentOS](https://github.com/Ash1971-sys/Devpost_AgentOS)** | Turns requests into task plans with Google ADK, MCP tools and human approvals. | [Devpost ↗](https://devpost.com/software/agentos-e0wuf1) |
-| **[Amazon ML Challenge](https://github.com/Ash1971-sys/Amazon-ML-challenge)** | Predicts prices from product descriptions, pack size, weight and brand using XGBoost. | [Pipeline ↗](https://github.com/Ash1971-sys/Amazon-ML-challenge/blob/main/Amazon-Ml-Challange-2025-main/complete_ml_pipeline.py) |
-| **[Premier League Analytics](https://github.com/Ash1971-sys/PL-)** | Compares five seasons of match data and lets fans test formations in Tactical 11. | [Live demo ↗](https://premier-league-analytics-ecru.vercel.app) |
-| **[AI Trip Planner](https://github.com/Ash1971-sys/AI-Trip-Planner)** | Finds festivals by month or country and builds itineraries with estimated costs. | [Sample ↗](https://github.com/Ash1971-sys/AI-Trip-Planner#preview) |
-| **[ClimatePulse India](https://github.com/Ash1971-sys/Climate)** | Maps climate conditions and passive building strategies across 700+ districts. | [Live demo ↗](https://indian-climate-analysis.vercel.app) |
+## Selected projects
 
-## 🛠️ Tech stack
+| Project & code | What you can try | Explore |
+| :--- | :--- | :--- |
+| **[PriceLab](https://github.com/Ash1971-sys/Amazon-ML-challenge)** | Estimate prices from catalog descriptions and compare pack sizes. My [Amazon ML Challenge pipeline](https://github.com/Ash1971-sys/Amazon-ML-challenge/blob/main/Amazon-Ml-Challange-2025-main/complete_ml_pipeline.py) uses XGBoost. | [Live demo ↗](https://ashmit-pricelab.vercel.app/) |
+| **[AgentOS](https://github.com/Ash1971-sys/Devpost_AgentOS)** | See how an AI agent turns a request into a plan, connects tools and asks for approval before acting. | [Devpost ↗](https://devpost.com/software/agentos-e0wuf1) |
+| **[ClimatePulse India](https://github.com/Ash1971-sys/Climate)** | Explore climate data for 700+ districts and find passive building strategies for each location. | [Live demo ↗](https://indian-climate-analysis.vercel.app/) |
+| **[Premier League Analytics](https://github.com/Ash1971-sys/PL-)** | Compare teams across five seasons and build a starting lineup in Tactical 11. | [Live demo ↗](https://premier-league-analytics-ecru.vercel.app/) |
+| **[Checkout Analytics](https://github.com/Ash1971-sys/Samatrix)** | Change visitor and purchase counts to see how they affect an A/B test with simulated data. | [Live demo ↗](https://ashmit-checkout-analytics.vercel.app/) |
+| **[AI Trip Planner](https://github.com/Ash1971-sys/AI-Trip-Planner)** | Find a festival by month or country and build a daily itinerary with estimated costs. | [Example ↗](https://github.com/Ash1971-sys/AI-Trip-Planner#preview) |
 
-<img alt="Python" src="https://img.shields.io/badge/Python-306998?style=for-the-badge&amp;logo=python&amp;logoColor=white"> <img alt="Jupyter Notebook" src="https://img.shields.io/badge/Jupyter_Notebook-BE5118?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white"> <img alt="HTML" src="https://img.shields.io/badge/HTML-CB4221?style=for-the-badge&amp;logo=html5&amp;logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black">
+## What I work with
 
-## 🏆 Hackathon & achievements
+- **Applied AI** · Google ADK, MCP tools, LLM agents and [document search with retrieval-augmented generation](https://github.com/Ash1971-sys/Rag)
+- **Machine learning and analytics** · Python, Jupyter, XGBoost, feature engineering, regression and A/B testing
+- **Interfaces** · JavaScript, HTML, CSS and interactive dashboards
+
+## Hackathon & credentials
 
 **[AgentOS · All Things Agentic Hackathon](https://devpost.com/software/agentos-e0wuf1)**
 
-Our two-person team built an AI workspace that creates tool integrations on demand. I implemented frontend animations, refined the interface and fixed bugs.
+Our two-person team built an AI workspace that creates tool integrations on demand. I implemented frontend animations, refined the interface and fixed bugs. [System architecture ↗](https://github.com/Ash1971-sys/Devpost_AgentOS/blob/main/docs/architecture.md)
 
-[View our submission](https://devpost.com/software/agentos-e0wuf1) &nbsp;·&nbsp; [System architecture](https://github.com/Ash1971-sys/Devpost_AgentOS/blob/main/docs/architecture.md) &nbsp;·&nbsp; [My Devpost achievements](https://devpost.com/ashmit-23bcon2167/achievements)
-
-### Google Cloud credentials
-
-| <a href="https://www.credly.com/org/google-cloud/badge/generative-ai-leader-certification"><img src="https://images.credly.com/size/340x340/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob" width="94" alt="Generative AI Leader Certification"></a> | <a href="https://www.credly.com/org/google-cloud/badge/google-cloud-computing-foundations-certificate"><img src="https://images.credly.com/size/340x340/images/4dda8ae4-99ee-476c-bca3-6f0adbab42fe/image.png" width="94" alt="Google Cloud Computing Foundations Certificate"></a> |
-| :---: | :---: |
-| **[Generative AI Leader](https://www.credly.com/org/google-cloud/badge/generative-ai-leader-certification)** | **[Cloud Computing Foundations](https://www.credly.com/org/google-cloud/badge/google-cloud-computing-foundations-certificate)** |
-| Certification · Valid through Jul 2029 | Certificate · Issued Mar 2025 |
+**Google Cloud** · [Generative AI Leader](https://www.credly.com/org/google-cloud/badge/generative-ai-leader-certification) (valid through July 2029) · [Cloud Computing Foundations](https://www.credly.com/org/google-cloud/badge/google-cloud-computing-foundations-certificate) (March 2025)
 
 **Skill badges** &nbsp;·&nbsp; [ML data preparation](https://www.credly.com/org/google-cloud/badge/prepare-data-for-ml-apis-on-google-cloud-skill-badg) · [Network security](https://www.credly.com/org/google-cloud/badge/build-a-secure-google-cloud-network-skill-badge) · [Load balancing](https://www.credly.com/org/google-cloud/badge/implement-load-balancing-on-compute-engine-skill-ba) · [App development environments](https://www.credly.com/org/google-cloud/badge/set-up-an-app-dev-environment-on-google-cloud-skill)
 
 **Labs OnAir** &nbsp;·&nbsp; Conversational Analytics in BigQuery · September 2026
 
-## 🌐 Get in touch
-
-Open to discussing applied AI, ML pipelines or agent systems. Feel free to reach out via [GitHub](https://github.com/Ash1971-sys), [LinkedIn](https://www.linkedin.com/in/ashmit-rana-43351628b/) or [email](mailto:ashmitrana676@gmail.com).
-
-<a href="https://www.linkedin.com/in/ashmit-rana-43351628b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969B7?style=for-the-badge"></a> <a href="mailto:ashmitrana676@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-B73E37?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a> <a href="https://devpost.com/ashmit-23bcon2167/achievements"><img alt="Devpost" src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&amp;logo=devpost&amp;logoColor=white"></a> <a href="https://github.com/Ash1971-sys?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-263651?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+[Visit my portfolio](https://ashmit-rana-portfolio.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/ashmit-rana-43351628b/) · [Browse repositories](https://github.com/Ash1971-sys?tab=repositories)
