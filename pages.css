@@ -5,7 +5,7 @@ dialog::backdrop{background:#1d21172b}
 .page-header,.page-footer{font:700 14px var(--mono)}
 .page-no{font-weight:700}
 .page-footer button{padding:8px 0;gap:.75em}
-.page-footer button:hover,.links :is(a,button):hover{color:#1f58e1}
+.page-footer button:hover,.links :is(a,button):hover{color:#a84104}
 .prev svg,.left svg{rotate:180deg}
 .content{display:grid;align-items:center;padding:5vh 0}
 .sheet{width:min(100%,940px);margin:auto;animation:appear .45s ease-out both}
@@ -38,12 +38,12 @@ h3{font-size:clamp(29px,3vw,48px);margin:.25em 0;line-height:1.05;letter-spacing
 .perspective{width:min(100%,61svh,550px);margin:auto;perspective:1200px;container-type:inline-size}
 .business{position:relative;width:100%;aspect-ratio:1.78;display:block;transform-style:preserve-3d;transition:transform .65s cubic-bezier(.2,.75,.32,1.08),rotate .22s ease-out;border-radius:3cqw;box-shadow:0 3cqw 7cqw #28231733}
 .flipped{transform:rotateY(180deg)}
-.business-face{border-radius:inherit;position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;backface-visibility:hidden;background:#142c59;color:white;padding:6cqw 7cqw;font:400 3.2cqw var(--mono);overflow:hidden}
+.business-face{border-radius:inherit;position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;backface-visibility:hidden;background:#30251f;color:white;padding:6cqw 7cqw;font:400 3.2cqw var(--mono);overflow:hidden}
 .card-top{display:flex;justify-content:space-between;width:100%;align-items:center;font-weight:700}
 .card-top img{width:10cqw}
 .business strong{display:block;font:600 9cqw/1.2 var(--pixel);margin-top:auto;letter-spacing:-.06em}
 .business small{margin-top:auto;font-size:3cqw}
-.reverse{transform:rotateY(180deg);background:#97e6fa;color:var(--ink);flex-direction:row;align-items:center;justify-content:space-between;text-align:left}
+.reverse{transform:rotateY(180deg);background:#ffb155;color:var(--ink);flex-direction:row;align-items:center;justify-content:space-between;text-align:left}
 .reverse strong{font-size:7cqw;letter-spacing:-.05em;margin-bottom:1.5cqw}
 .reverse canvas{width:41%;height:auto;image-rendering:pixelated}
 @media(max-width:760px){
@@ -60,9 +60,9 @@ h3{font-size:clamp(29px,3vw,48px);margin:.25em 0;line-height:1.05;letter-spacing
 
 
 .picker{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:2em}
-.picker button{background:#e4efff;border-radius:7px;padding:.65em .85em;font-size:14px;font-weight:600}
-.picker button:hover{background:#cfdefc}
-.picker button[aria-pressed=true]{background:#245ae6;color:white}
+.picker button{background:#ffebd1;border-radius:7px;padding:.65em .85em;font-size:14px;font-weight:600}
+.picker button:hover{background:#ffd199}
+.picker button[aria-pressed=true]{background:#bf4600;color:white}
 .section-1 h2{margin-bottom:.45em}
 .section-1 .projects{grid-template-columns:33% 1fr}
 @media(max-width:760px){

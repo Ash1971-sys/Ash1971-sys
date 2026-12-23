@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900">
  <defs>
   <g id="cloud">
-   <path fill="#c9e5ff" d="M0 52h16V36h28V20h16V8h44v12h16v20h24v12h24v12H0z"/>
+   <path fill="#ffd19a" d="M0 52h16V36h28V20h16V8h44v12h16v20h24v12h24v12H0z"/>
    <path fill="#fff" d="M0 46h16V30h28V14h16V2h44v12h16v20h24v12h24v10H0z"/>
-   <path fill="#e4f3ff" d="M28 48h28V38h16V26h12v20h28v10H28z"/>
+   <path fill="#ffebca" d="M28 48h28V38h16V26h12v20h28v10H28z"/>
   </g>
   <path id="star" d="M0-13h4v9h9v8H4v9h-8V4h-9v-8h9v-9Z"/>
  </defs>
@@ -11,11 +11,11 @@
  <use href="#cloud" transform="translate(1260 257) scale(1.55)"/>
  <use href="#cloud" transform="translate(-80 575) scale(.95)"/>
  <use href="#cloud" transform="translate(490 694) scale(1.2)"/>
- <use href="#star" x="1190" y="152" fill="#5d8af2"/>
- <use href="#star" x="735" y="372" fill="#61cad3"/>
- <use href="#star" x="1310" y="586" fill="#9788f3"/>
- <use href="#star" x="74" y="402" fill="#adcfff"/>
- <use href="#star" transform="translate(470 154) scale(.6)" fill="#84adff"/>
- <use href="#star" transform="translate(1230 186) scale(.55)" fill="#8acbff"/>
- <use href="#star" transform="translate(653 582) scale(.65)" fill="#9991ed"/>
+ <use href="#star" x="1190" y="152" fill="#ff8620"/>
+ <use href="#star" x="735" y="372" fill="#ee781d"/>
+ <use href="#star" x="1310" y="586" fill="#f3932c"/>
+ <use href="#star" x="74" y="402" fill="#ffc677"/>
+ <use href="#star" transform="translate(470 154) scale(.6)" fill="#ffb23e"/>
+ <use href="#star" transform="translate(1230 186) scale(.55)" fill="#ff9b42"/>
+ <use href="#star" transform="translate(653 582) scale(.65)" fill="#fdb043"/>
 </svg>

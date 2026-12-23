@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 238">
  <defs>
   <pattern id="windows" width="18" height="22" patternUnits="userSpaceOnUse"><path fill="#fff" opacity=".55" d="M5 7h8v9H5z"/></pattern>
-  <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#eff9ff" stop-opacity="0"/><stop offset="1" stop-color="#ecf6ff" stop-opacity=".98"/></linearGradient>
+  <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#fff5da" stop-opacity="0"/><stop offset="1" stop-color="#fff2d9" stop-opacity=".98"/></linearGradient>
   <path id="city" d="M0 38h46v72h16V80h48v52h32V96h16V66h12V39h5v27h12v30h20v42h18v-20h54v34h55v-26h26v-14h12v-9h12v9h12v14h20v37h24v-18h52v32h54v-16h29v-18h42v28h30v-10h27v-44h20V94h8v23h20v34h38v20h40v-30h70v-25h25v-12h15v12h24v47h30v-30h55v10h42v-23h20V96h20v24h22v35h48V93h35v44h30V63h12V50h24v13h12v61h46V84h38v26h26V46h26V22h10v24h20v92h45V78h42v160H0Z"/>
  </defs>
- <path fill="#bbdfff" opacity=".64" d="M0 20h98v38h46v24h100v34h58v-22h22V60h48v44h72v17h82v15h302v-24h148V92h128V65h58V44h80v22h42V24h42V0h114v238H0z"/>
- <use href="#city" fill="#91bbf7" opacity=".68"/><use href="#city" fill="url(#windows)"/>
- <path fill="#a3a9eb" opacity=".45" d="M0 132h68v22h62v-20h41v46h65v-28h80v52h404v-31h190v13h154v-38h108v-20h66v32h56v-40h48V84h66v36h52v118H0z"/>
+ <path fill="#ffbc6f" opacity=".64" d="M0 20h98v38h46v24h100v34h58v-22h22V60h48v44h72v17h82v15h302v-24h148V92h128V65h58V44h80v22h42V24h42V0h114v238H0z"/>
+ <use href="#city" fill="#f38c40" opacity=".68"/><use href="#city" fill="url(#windows)"/>
+ <path fill="#dd773c" opacity=".45" d="M0 132h68v22h62v-20h41v46h65v-28h80v52h404v-31h190v13h154v-38h108v-20h66v32h56v-40h48V84h66v36h52v118H0z"/>
  <path fill="url(#mist)" d="M0 0h1440v238H0z"/>
 </svg>

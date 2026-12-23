@@ -27,7 +27,7 @@ export function letters(word, startY = 0) {
 export function wordmark(){
   const cells = [...letters('ASHMIT'), ...letters('RANA.',11)]
   return '<svg viewBox="0 0 440 210" aria-hidden="true">' + cells.map(([x,y])=>{
-    const fill = y<10 ? '#142c59' : x>=32 ? '#08bda6' : '#275eea'
+    const fill = y<10 ? '#30251f' : x>=32 ? '#ffab21' : '#ed620b'
     return '<rect x="'+x*10+'" y="'+y*10+'" width="9.15" height="9.15" rx="1.2" fill="'+fill+'" style="--delay:'+(x*14+y*18)+'ms"/>'
   }).join('')+'</svg>'
 }

@@ -6,18 +6,18 @@
 @import "./pages.css";
 
 @font-face{font-family:Space;src:url("@fontsource-variable/space-grotesk/files/space-grotesk-latin-wght-normal.woff2") format("woff2");font-weight:300 700;font-display:swap}
-:root{--paper:#f4faff;--ink:#142c59;--accent:#275eea;--mono:"Space Mono",monospace;--pixel:"Pixelify Sans",monospace;--edge:clamp(24px,4.5vw,96px);--gap:clamp(24px,4.9vh,62px)}
+:root{--paper:#fff8ec;--ink:#30251f;--accent:#ed620b;--mono:"Space Mono",monospace;--pixel:"Pixelify Sans",monospace;--edge:clamp(24px,4.5vw,96px);--gap:clamp(24px,4.9vh,62px)}
 *{box-sizing:border-box}
 body,h1,p{margin:0}
 body{background:var(--paper);color:var(--ink);font:500 16px Space,Arial,sans-serif}
 button,a{color:inherit;font:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 button{border:0;background:none;padding:0}
-button:focus-visible,a:focus-visible{outline:3px solid #1469ce;outline-offset:4px}
+button:focus-visible,a:focus-visible{outline:3px solid #984008;outline-offset:4px}
 a{text-decoration:none}
 button svg,a svg,footer svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;width:1.35em;height:1.35em;flex-shrink:0}
 .symbols{position:absolute;width:0;height:0}
 .home,.page{min-height:100vh;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;padding:var(--gap) var(--edge);position:relative;isolation:isolate;overflow:hidden}
-.home{background:linear-gradient(155deg,#f9fcff 3%,#e8f5ff 49%,#d7e8ff 75%,#ebe9ff)}
+.home{background:radial-gradient(ellipse at 15% 16%,#fffdf7 0%,#fff2dc 38%,transparent 69%),linear-gradient(171deg,#fff2d4 0%,#ffda96 60%,#ffae64 90%)}
 .home:after,.page:after,.face:after,.wheel:after,.business-face:after{content:"";position:absolute;inset:0;background:url(./grain.svg);opacity:.11;pointer-events:none;border-radius:inherit}
 header,footer,.brand,.actions,.sound,.wave,.pill,.availability,.clock,.shortcuts,.shortcuts span,.page-footer,.page-header,.page-footer button{display:flex;align-items:center}
 header,footer,.page-footer,.page-header{justify-content:space-between;z-index:3}
@@ -35,12 +35,12 @@ header,footer,.page-footer,.page-header{justify-content:space-between;z-index:3}
 .sound[aria-pressed=true] .wave i{animation-name:wave;animation-duration:.65s;animation-iteration-count:infinite;animation-direction:alternate;background:var(--accent)}
 @keyframes wave{to{transform:scaleY(.28)}}
 .pill{background:var(--ink);color:white;border-radius:40px;font-size:clamp(14px,1.06vw,19px);padding:.88em 1.45em;gap:.65em;font-weight:600;letter-spacing:-.02em;transition:transform .24s,background .24s}
-.pill:hover{transform:translateY(-2px);background:#164be1}
+.pill:hover{transform:translateY(-2px);background:#a54207}
 .pill:active{transform:scale(.97)}
 main{width:min(86vw,1680px);margin:auto;display:flex;justify-content:space-between;align-items:center;position:relative;padding:0 8% 0 1.25%;min-height:clamp(510px,76svh,1100px)}
 .intro{width:min(41vw,66svh,805px);position:relative;z-index:1}
 .availability{gap:1em;font-weight:700;letter-spacing:.06em}
-.availability i{width:.74em;height:.74em;border-radius:50%;background:#00a88d;box-shadow:0 0 0 .32em #00a88d1b;margin-left:.3em}
+.availability i{width:.74em;height:.74em;border-radius:50%;background:#028365;box-shadow:0 0 0 .32em #0283651b;margin-left:.3em}
 h1{margin:clamp(22px,4vh,55px) 0 clamp(19px,3.2vh,44px);line-height:0}
 h1 svg{width:100%;overflow:visible}
 .intro p{display:flex;align-items:center;font-weight:500;font-size:clamp(24px,2.35vw,50px);letter-spacing:-.058em}
@@ -49,7 +49,7 @@ h1 svg{width:100%;overflow:visible}
 footer{align-self:end}
 .shortcuts{gap:2.1em;font:400 clamp(12px,.96vw,16px) var(--mono)}
 .shortcuts span{gap:.28em}
-kbd{font:inherit;display:grid;place-items:center;min-width:2.15em;height:2em;padding:0 .4em;border:1px solid #8eaad1;box-shadow:0 1.5px #8eaad1;border-radius:5px;background:#ffffff55}
+kbd{font:inherit;display:grid;place-items:center;min-width:2.15em;height:2em;padding:0 .4em;border:1px solid #bb8962;box-shadow:0 1.5px #bb8962;border-radius:5px;background:#ffffff55}
 kbd:last-of-type{margin-right:.4em}
 kbd svg{width:1.15em}
 .clock{gap:.65em;letter-spacing:.028em}
@@ -93,18 +93,20 @@ kbd svg{width:1.15em}
 .sky{position:absolute;inset:0;pointer-events:none;background:url(./horizon.svg) center bottom / 100% auto no-repeat}
 .sky:before{content:"";position:absolute;inset:0;background:url(./clouds.svg) center center / cover;opacity:.88}
 .home:after{opacity:.055}
+.sky:after{content:"";position:absolute;top:47%;left:73%;transform:translate(-50%,-50%);width:min(44vw,73svh,850px);aspect-ratio:1;border-radius:50%;background:linear-gradient(#ffffed,#fff1a3);box-shadow:0 0 70px 28px #fff8c993;z-index:-1}
+.sky{isolation:isolate}
 .intro rect{animation:light .48s var(--delay) both}
-@keyframes light{from{opacity:.12;fill:#82dffa}50%{opacity:1;fill:#588eff}}
+@keyframes light{from{opacity:.12;fill:#ffca6d}50%{opacity:1;fill:#ff9435}}
 .quick,.quick a{display:flex;align-items:center}
 .quick{gap:clamp(17px,1.9vw,38px);margin-top:clamp(22px,4vh,64px);font-size:clamp(15px,1.1vw,22px);font-weight:650}
 .quick a{gap:.5em}
-.quick .work{background:#245ae6;box-shadow:0 4px 0 #1640b1,0 9px 22px #346dff32;border-radius:12px;padding:.94em 1.35em;font-size:inherit;gap:.9em}
-.quick .work:hover{background:#1347ce}
-.quick a:not(.work):hover,.hint,.quick a:last-child svg{color:#1956ce}
+.quick .work{background:#ff7d1b;color:#281c12;box-shadow:0 4px 0 #ad4504,0 9px 22px #cf561332;border-radius:12px;padding:.94em 1.35em;font-size:inherit;gap:.9em}
+.quick .work:hover{background:#ff9b36}
+.quick a:not(.work):hover,.hint,.quick a:last-child svg{color:#a23d00}
 .quick .work svg{transition:translate .2s}
 .quick .work:hover svg{translate:3px 0}
 @media(min-width:761px) and (max-width:1100px){
- .quick{gap:15px;font-size:14px}
+ .quick{gap:14px;font-size:13px}
  .quick .work{padding:.85em 1em}
  .hint{display:none}
 }
@@ -114,9 +116,10 @@ kbd svg{width:1.15em}
  .quick .work{padding:.8em .95em;gap:.4em}
  .quick a{gap:.35em}
  .sky{background-size:auto 24%}
+ .sky:after{top:69%;left:50%;width:min(86vw,43svh)}
  .sky:before{background-size:auto 75%;background-position:60% 90%;background-repeat:no-repeat;opacity:.48}
  main{gap:clamp(46px,7.1svh,70px)}
  .stage{width:clamp(190px,min(60vw,26svh),310px)}
 }
 
-@media(min-width:1101px){.hint{right:119%;top:78%}}
+@media(min-width:1101px){.hint{right:120%;top:74%}}

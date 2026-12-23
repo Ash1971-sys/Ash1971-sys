@@ -11,12 +11,12 @@ const $=s=>document.querySelector(s)
 const link=(label,url)=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+icon('external')+'</a>'
 const contacts=()=>link(email,'mailto:'+email)+link('LinkedIn',linkedin)+link('GitHub',github)
 const projects=[
-  ['PriceLab','Machine learning','Estimate a product’s price from its description, compare pack sizes or train a regression model with your own CSV. My Amazon ML Challenge pipeline uses brand, weight and pack size as features for XGBoost.','Amazon-ML-challenge','Live demo','https://ashmit-pricelab.vercel.app','#a5c7ff'],
-  ['AgentOS','AI agents','A workspace that turns a request into a plan, builds missing tools and asks for approval before running tasks. I worked on frontend animations, interface design and bug fixes in a two-person team.','Devpost_AgentOS','View on Devpost','https://devpost.com/software/agentos-e0wuf1','#9cdefc'],
-  ['ClimatePulse India','Climate data','Explore local climate conditions across more than 700 Indian districts and see which passive building strategies fit each location.','Climate','Live demo','https://indian-climate-analysis.vercel.app','#79e0d1'],
-  ['Premier League Analytics','Sports analytics','Compare five seasons of match data, then try out formations and build your own lineup in Tactical 11.','PL-','Live demo','https://premier-league-analytics-ecru.vercel.app','#bab0fa'],
-  ['Checkout Analytics','A/B testing','Test whether a new checkout improved conversion. Start with a simulated experiment of 10,000 visitors per group, change the counts and see how the result changes.','Samatrix','Live demo','https://ashmit-checkout-analytics.vercel.app','#95e6ed'],
-  ['AI Trip Planner','Python','Start with a festival and a budget. This command-line planner filters events by month or country and builds a daily itinerary with cost estimates.','AI-Trip-Planner','See example',github+'/AI-Trip-Planner#preview','#90cbe3']
+  ['PriceLab','Machine learning','Estimate a product’s price from its description, compare pack sizes or train a regression model with your own CSV. My Amazon ML Challenge pipeline uses brand, weight and pack size as features for XGBoost.','Amazon-ML-challenge','Live demo','https://ashmit-pricelab.vercel.app','#ffb25c'],
+  ['AgentOS','AI agents','A workspace that turns a request into a plan, builds missing tools and asks for approval before running tasks. I worked on frontend animations, interface design and bug fixes in a two-person team.','Devpost_AgentOS','View on Devpost','https://devpost.com/software/agentos-e0wuf1','#ffcd7d'],
+  ['ClimatePulse India','Climate data','Explore local climate conditions across more than 700 Indian districts and see which passive building strategies fit each location.','Climate','Live demo','https://indian-climate-analysis.vercel.app','#b8d2a6'],
+  ['Premier League Analytics','Sports analytics','Compare five seasons of match data, then try out formations and build your own lineup in Tactical 11.','PL-','Live demo','https://premier-league-analytics-ecru.vercel.app','#edbc99'],
+  ['Checkout Analytics','A/B testing','Test whether a new checkout improved conversion. Start with a simulated experiment of 10,000 visitors per group, change the counts and see how the result changes.','Samatrix','Live demo','https://ashmit-checkout-analytics.vercel.app','#ffdf8f'],
+  ['AI Trip Planner','Python','Start with a festival and a budget. This command-line planner filters events by month or country and builds a daily itinerary with cost estimates.','AI-Trip-Planner','See example',github+'/AI-Trip-Planner#preview','#f8ae69']
 ]
 function about(){
   return '<div class="bio"><p>I’m Ashmit, an AI/ML engineer based in India.</p><p>I build tools that help people search documents, plan tasks and explore data. My favorite part is making the results easy to use, whether that means a map of India’s climate or a football tactics board.</p><div class="links">'+link('GitHub',github)+link('LinkedIn',linkedin)+'</div></div>'
@@ -65,7 +65,7 @@ export function renderSection(n,activeProject){
   $('.content').innerHTML='<div class="sheet section-'+n+'"><h2 id="page-title">'+menuIcon(n)+name+'</h2>'+[about,project,skills,businessCard,contact][n](activeProject)+'</div>'
   if(n!==3)return
   const qr=$('canvas')
-  QRCode.toCanvas(qr,linkedin,{scale:10,margin:4,color:{dark:'#142c59'}})
+  QRCode.toCanvas(qr,linkedin,{scale:10,margin:4,color:{dark:'#30251f'}})
   qr.removeAttribute('style')
   const box=$('.perspective')
   box.onpointermove=e=>{
